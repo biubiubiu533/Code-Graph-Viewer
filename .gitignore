@@ -11,3 +11,6 @@ Thumbs.db
 
 # Generated data files (project-specific)
 code_graph_data.js
+
+# Skill state (user-specific, persisted across sessions)
+state/
